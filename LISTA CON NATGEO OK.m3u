@@ -1,204 +1,203 @@
 #EXTM3U
-#EXTINF:11,A&E
-http://154.12.107.98:8000/play/a08m
-#EXTINF:11,A&E HD
-http://154.12.107.98:8000/play/a0aj
-#EXTINF:11,A3series
-http://154.12.107.98:8000/play/a013
-#EXTINF:11,Adult Swim
-http://154.12.107.98:8000/play/a0c1
-#EXTINF:11,Adult Swim
-http://154.12.107.98:8000/play/a09h
-#EXTINF:11,AMC
-http://154.12.107.98:8000/play/a09t
-#EXTINF:11,AMC HD
-http://154.12.107.98:8000/play/a0cm
-#EXTINF:11,AMC Series
-http://154.12.107.98:8000/play/a087
-#EXTINF:11,Animal Planet
-http://154.12.107.98:8000/play/a08p
-#EXTINF:11,Animal Planet
-http://154.12.107.98:8000/play/a08p
-#EXTINF:11,Animal Planet HD
-http://154.12.107.98:8000/play/a0ah
-#EXTINF:11,AXN
-http://154.12.107.98:8000/play/a09r
-#EXTINF:11,AZ click HD
-http://154.12.107.98:8000/play/a0cr
-#EXTINF:11,Azcorazon
-http://154.12.107.98:8000/play/a09j
-#EXTINF:11,Azmundo
-http://154.12.107.98:8000/play/a08i
-#EXTINF:11,Babytv
-http://154.12.107.98:8000/play/a086
-#EXTINF:11,BBC News
+#EXTINF:11 group-title="Noticias e Internacional",BBC News
 http://154.12.107.98:8000/play/a0c4
-#EXTINF:11,Cartoonito
-http://154.12.107.98:8000/play/a0c0
-#EXTINF:11,Cartoonito
-http://154.12.107.98:8000/play/a09d
-#EXTINF:11,Cine Latino
-http://154.12.107.98:8000/play/a07u
-#EXTINF:11,Cinecanal
-http://154.12.107.98:8000/play/a07y
-#EXTINF:11,Cinecanal HD
-http://154.12.107.98:8000/play/a0bw
-#EXTINF:11,Cinemax
-http://154.12.107.98:8000/play/a07v
-#EXTINF:11,CNN
+#EXTINF:11 group-title="Noticias e Internacional",CNN
 http://154.12.107.98:8000/play/a08c
-#EXTINF:11,CNN Español
+#EXTINF:11 group-title="Noticias e Internacional",CNN Español
 http://154.12.107.98:8000/play/a0c3
-#EXTINF:11,Concert Channel
-http://154.12.107.98:8000/play/a07q
-#EXTINF:11,DHE HD
-http://154.12.107.98:8000/play/a0cq
-#EXTINF:11,Discovery
-http://154.12.107.98:8000/play/a0a4
-#EXTINF:11,Discovery
-http://154.12.107.98:8000/play/a08o
-#EXTINF:11,Discovery H&H HD
-http://154.12.107.98:8000/play/a0ae
-#EXTINF:11,Discovery ID
-http://154.12.107.98:8000/play/a0a9
-#EXTINF:11,Discovery ID
-http://154.12.107.98:8000/play/a07m
-#EXTINF:11,Discovery Kids
-http://154.12.107.98:8000/play/a07g
-#EXTINF:11,Discovery Science
-http://154.12.107.98:8000/play/a089
-#EXTINF:11,Discovery Theater HD
-http://154.12.107.98:8000/play/a0ad
-#EXTINF:11,Discovery Turbo
-http://154.12.107.98:8000/play/a07k
-#EXTINF:11,Discovery World
-http://154.12.107.98:8000/play/a0a6
-#EXTINF:11,Disney
-http://154.12.107.98:8000/play/a07i
-#EXTINF:11,Disney JR
-http://154.12.107.98:8000/play/a09e
-#EXTINF:11,E!
-http://154.12.107.98:8000/play/a08l
-#EXTINF:0,E! HD
-http://154.12.107.98:8000/play/a0ai
-#EXTINF:11,Enlace
-http://154.12.107.98:8000/play/a0c5
-#EXTINF:11,ESPN
-http://154.12.107.98:8000/play/a08s
-#EXTINF:11,ESPN 2
-http://154.12.107.98:8000/play/a08t
-#EXTINF:11,ESPN 2
-http://154.12.107.98:8000/play/a08t
-#EXTINF:11,ESPN 3
-http://154.12.107.98:8000/play/a090
-#EXTINF:11,ESPN 3
-http://154.12.107.98:8000/play/a09x
-#EXTINF:11,ESPN 6
-http://154.12.107.98:8000/play/a0a0
-#EXTINF:11,ESPN 6
-http://154.12.107.98:8000/play/a09o
-#EXTINF:11,Europa HD
-http://154.12.107.98:8000/play/a0co
-#EXTINF:11,EWTN
-http://154.12.107.98:8000/play/a09v
-#EXTINF:11,EXA TV
-http://154.12.107.98:8000/play/a08u
-#EXTINF:11,Film&Arts HD
-http://154.12.107.98:8000/play/a0cl
-#EXTINF:11,FOX GT HD
-http://154.12.107.98:8000/play/a0ca
-#EXTINF:11,FX
-http://154.12.107.98:8000/play/a0iu
-#EXTINF:11,FX HD
-http://154.12.107.98:8000/play/a0cn
-#EXTINF:11,Golden
-http://154.12.107.98:8000/play/a093
-#EXTINF:11,Golden Premier HD
-http://154.12.107.98:8000/play/a0ob
-#EXTINF:11,Golden Premier 2 HD
-http://154.12.107.98:8000/play/a0oc
-#EXTINF:11,Golf Channel HD
-http://154.12.107.98:8000/play/a0ct
-#EXTINF:11,Gourmet
-http://154.12.107.98:8000/play/a0iw
-#EXTINF:11,H2
-http://154.12.107.98:8000/play/a08y
-#EXTINF:11,HGTV
-http://154.12.107.98:8000/play/a088
-#EXTINF:11,History HD
-http://154.12.107.98:8000/play/a0c6
-#EXTINF:11,History Channel
-http://154.12.107.98:8000/play/a08q
-#EXTINF:11,Hola TV HD
-http://154.12.107.98:8000/play/a0cc
-#EXTINF:11,HTV
-http://154.12.107.98:8000/play/a0j1
-#EXTINF:11,Lifetime
-http://154.12.107.98:8000/play/a09n
-#EXTINF:11,LVM
-http://154.12.107.98:8000/play/a07n
-#EXTINF:11,Multipremier
-http://154.12.107.98:8000/play/a07r
-#EXTINF:11,Natgeo
-http://154.12.107.98:8000/play/a0a1
-#EXTINF:11,National Geographic
-http://154.12.107.98:8000/play/a09m
-#EXTINF:11,Pasiones
-http://154.12.107.98:8000/play/a0a7
-#EXTINF:11,RCN Novelas
-http://154.12.107.98:8000/play/a0iv
-#EXTINF:11,SONY
-http://154.12.107.98:8000/play/a08j
-#EXTINF:11,SONY HD
-http://154.12.107.98:8000/play/a0bv
-#EXTINF:11,Sony Movies HD
-http://154.12.107.98:8000/play/a0cp
-#EXTINF:11,Space
-http://154.12.107.98:8000/play/a09k
-#EXTINF:11,Star Channel
-http://154.12.107.98:8000/play/a07j
-#EXTINF:11,STAR CHANNEL HD
-http://154.12.107.98:8000/play/a0bt
-#EXTINF:11,Star TVE HD
-http://154.12.107.98:8000/play/a0cs
-#EXTINF:11,Studio Universal
-http://154.12.107.98:8000/play/a07w
-#EXTINF:11,Studio Universal HD
-http://154.12.107.98:8000/play/a0ck
-#EXTINF:11,SUN
-http://154.12.107.98:8000/play/a0ix
-#EXTINF:11,TCM
-http://154.12.107.98:8000/play/a094
-#EXTINF:11,Telemundo
+#EXTINF:11 group-title="Noticias e Internacional",Telemundo
 http://154.12.107.98:8000/play/a09i
-#EXTINF:11,Telemundo HD
+#EXTINF:11 group-title="Noticias e Internacional",Telemundo HD
 http://154.12.107.98:8000/play/a0ak
-#EXTINF:11,TLC
-http://154.12.107.98:8000/play/a08r
-#EXTINF:11,TNT
-http://154.12.107.98:8000/play/a09s
-#EXTINF:11,TNT HD
-http://154.12.107.98:8000/play/a0ac
-#EXTINF:11,TNT Series
-http://154.12.107.98:8000/play/a09l
-#EXTINF:11,TNT Series HD
-http://154.12.107.98:8000/play/a0a3
-#EXTINF:11,Tooncast
-http://154.12.107.98:8000/play/a08h
-#EXTINF:11,Universal Cinema HD
-http://154.12.107.98:8000/play/a0c9
-#EXTINF:11,Universal Cinema HD
-http://154.12.107.98:8000/play/a0aa
-#EXTINF:11,UNIVERSAL COMEDY HD
-http://154.12.107.98:8000/play/a0ci
-#EXTINF:11,UNIVERSAL CRIME HD
-http://154.12.107.98:8000/play/a0ch
-#EXTINF:11,Universal Premier HD
-http://154.12.107.98:8000/play/a0cf
-#EXTINF:11,Universal Reality HD
-http://154.12.107.98:8000/play/a0cg
-#EXTINF:11,Universal TV
+#EXTINF:11 group-title="Deportes",ESPN
+http://154.12.107.98:8000/play/a08s
+#EXTINF:11 group-title="Deportes",ESPN 2
+http://154.12.107.98:8000/play/a08t
+#EXTINF:11 group-title="Deportes",ESPN 2
+http://154.12.107.98:8000/play/a08t
+#EXTINF:11 group-title="Deportes",ESPN 3
+http://154.12.107.98:8000/play/a090
+#EXTINF:11 group-title="Deportes",ESPN 3
+http://154.12.107.98:8000/play/a09x
+#EXTINF:11 group-title="Deportes",ESPN 6
+http://154.12.107.98:8000/play/a0a0
+#EXTINF:11 group-title="Deportes",ESPN 6
+http://154.12.107.98:8000/play/a09o
+#EXTINF:11 group-title="Cine y Series",A3series
+http://154.12.107.98:8000/play/a013
+#EXTINF:11 group-title="Cine y Series",AMC
+http://154.12.107.98:8000/play/a09t
+#EXTINF:11 group-title="Cine y Series",AMC HD
+http://154.12.107.98:8000/play/a0cm
+#EXTINF:11 group-title="Cine y Series",AMC Series
+http://154.12.107.98:8000/play/a087
+#EXTINF:11 group-title="Cine y Series",Cine Latino
+http://154.12.107.98:8000/play/a07u
+#EXTINF:11 group-title="Cine y Series",Cinecanal
+http://154.12.107.98:8000/play/a07y
+#EXTINF:11 group-title="Cine y Series",Cinecanal HD
+http://154.12.107.98:8000/play/a0bw
+#EXTINF:11 group-title="Cine y Series",Cinemax
+http://154.12.107.98:8000/play/a07v
+#EXTINF:11 group-title="Cine y Series",DHE HD
+http://154.12.107.98:8000/play/a0cq
+#EXTINF:11 group-title="Cine y Series",Europa HD
+http://154.12.107.98:8000/play/a0co
+#EXTINF:11 group-title="Cine y Series",Golden
+http://154.12.107.98:8000/play/a093
+#EXTINF:11 group-title="Cine y Series",Golden Premier HD
+http://154.12.107.98:8000/play/a0ob
+#EXTINF:11 group-title="Cine y Series",Golden Premier 2 HD
+http://154.12.107.98:8000/play/a0oc
+#EXTINF:11 group-title="Cine y Series",Multipremier
 http://154.12.107.98:8000/play/a07r
-#EXTINF:11,WARNER HD
+#EXTINF:11 group-title="Cine y Series",Pasiones
+http://154.12.107.98:8000/play/a0a7
+#EXTINF:11 group-title="Cine y Series",RCN Novelas
+http://154.12.107.98:8000/play/a0iv
+#EXTINF:11 group-title="Cine y Series",Sony Movies HD
+http://154.12.107.98:8000/play/a0cp
+#EXTINF:11 group-title="Cine y Series",Space
+http://154.12.107.98:8000/play/a09k
+#EXTINF:11 group-title="Cine y Series",Star Channel
+http://154.12.107.98:8000/play/a07j
+#EXTINF:11 group-title="Cine y Series",STAR CHANNEL HD
+http://154.12.107.98:8000/play/a0bt
+#EXTINF:11 group-title="Cine y Series",Star TVE HD
+http://154.12.107.98:8000/play/a0cs
+#EXTINF:11 group-title="Cine y Series",Studio Universal
+http://154.12.107.98:8000/play/a07w
+#EXTINF:11 group-title="Cine y Series",Studio Universal HD
+http://154.12.107.98:8000/play/a0ck
+#EXTINF:11 group-title="Cine y Series",TCM
+http://154.12.107.98:8000/play/a094
+#EXTINF:11 group-title="Cine y Series",TNT
+http://154.12.107.98:8000/play/a09s
+#EXTINF:11 group-title="Cine y Series",TNT HD
+http://154.12.107.98:8000/play/a0ac
+#EXTINF:11 group-title="Cine y Series",TNT Series
+http://154.12.107.98:8000/play/a09l
+#EXTINF:11 group-title="Cine y Series",TNT Series HD
+http://154.12.107.98:8000/play/a0a3
+#EXTINF:11 group-title="Cine y Series",Universal Cinema HD
+http://154.12.107.98:8000/play/a0c9
+#EXTINF:11 group-title="Cine y Series",Universal Cinema HD
+http://154.12.107.98:8000/play/a0aa
+#EXTINF:11 group-title="Cine y Series",UNIVERSAL COMEDY HD
+http://154.12.107.98:8000/play/a0ci
+#EXTINF:11 group-title="Cine y Series",UNIVERSAL CRIME HD
+http://154.12.107.98:8000/play/a0ch
+#EXTINF:11 group-title="Cine y Series",Universal Premier HD
+http://154.12.107.98:8000/play/a0cf
+#EXTINF:11 group-title="Cine y Series",Universal Reality HD
+http://154.12.107.98:8000/play/a0cg
+#EXTINF:11 group-title="Cine y Series",Universal TV
+http://154.12.107.98:8000/play/a07r
+#EXTINF:11 group-title="Cine y Series",WARNER HD
 http://154.12.107.98:8000/play/a0bu
-
+#EXTINF:11 group-title="Infantil",Babytv
+http://154.12.107.98:8000/play/a086
+#EXTINF:11 group-title="Infantil",Cartoonito
+http://154.12.107.98:8000/play/a0c0
+#EXTINF:11 group-title="Infantil",Cartoonito
+http://154.12.107.98:8000/play/a09d
+#EXTINF:11 group-title="Infantil",Discovery Kids
+http://154.12.107.98:8000/play/a07g
+#EXTINF:11 group-title="Infantil",Disney
+http://154.12.107.98:8000/play/a07i
+#EXTINF:11 group-title="Infantil",Disney JR
+http://154.12.107.98:8000/play/a09e
+#EXTINF:11 group-title="Infantil",Tooncast
+http://154.12.107.98:8000/play/a08h
+#EXTINF:11 group-title="Estilo de Vida y Variedades",A&E
+http://154.12.107.98:8000/play/a08m
+#EXTINF:11 group-title="Estilo de Vida y Variedades",A&E HD
+http://154.12.107.98:8000/play/a0aj
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Adult Swim
+http://154.12.107.98:8000/play/a0c1
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Adult Swim
+http://154.12.107.98:8000/play/a09h
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Animal Planet
+http://154.12.107.98:8000/play/a08p
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Animal Planet
+http://154.12.107.98:8000/play/a08p
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Animal Planet HD
+http://154.12.107.98:8000/play/a0ah
+#EXTINF:11 group-title="Estilo de Vida y Variedades",AXN
+http://154.12.107.98:8000/play/a09r
+#EXTINF:11 group-title="Estilo de Vida y Variedades",AZ click HD
+http://154.12.107.98:8000/play/a0cr
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Azcorazon
+http://154.12.107.98:8000/play/a09j
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Azmundo
+http://154.12.107.98:8000/play/a08i
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Concert Channel
+http://154.12.107.98:8000/play/a07q
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Discovery
+http://154.12.107.98:8000/play/a0a4
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Discovery
+http://154.12.107.98:8000/play/a08o
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Discovery H&H HD
+http://154.12.107.98:8000/play/a0ae
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Discovery ID
+http://154.12.107.98:8000/play/a0a9
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Discovery ID
+http://154.12.107.98:8000/play/a07m
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Discovery Science
+http://154.12.107.98:8000/play/a089
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Discovery Theater HD
+http://154.12.107.98:8000/play/a0ad
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Discovery Turbo
+http://154.12.107.98:8000/play/a07k
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Discovery World
+http://154.12.107.98:8000/play/a0a6
+#EXTINF:11 group-title="Estilo de Vida y Variedades",E!
+http://154.12.107.98:8000/play/a08l
+#EXTINF:0 group-title="Estilo de Vida y Variedades",E! HD
+http://154.12.107.98:8000/play/a0ai
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Enlace
+http://154.12.107.98:8000/play/a0c5
+#EXTINF:11 group-title="Estilo de Vida y Variedades",EWTN
+http://154.12.107.98:8000/play/a09v
+#EXTINF:11 group-title="Estilo de Vida y Variedades",EXA TV
+http://154.12.107.98:8000/play/a08u
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Film&Arts HD
+http://154.12.107.98:8000/play/a0cl
+#EXTINF:11 group-title="Estilo de Vida y Variedades",FOX GT HD
+http://154.12.107.98:8000/play/a0ca
+#EXTINF:11 group-title="Estilo de Vida y Variedades",FX
+http://154.12.107.98:8000/play/a0iu
+#EXTINF:11 group-title="Estilo de Vida y Variedades",FX HD
+http://154.12.107.98:8000/play/a0cn
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Golf Channel HD
+http://154.12.107.98:8000/play/a0ct
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Gourmet
+http://154.12.107.98:8000/play/a0iw
+#EXTINF:11 group-title="Estilo de Vida y Variedades",H2
+http://154.12.107.98:8000/play/a08y
+#EXTINF:11 group-title="Estilo de Vida y Variedades",HGTV
+http://154.12.107.98:8000/play/a088
+#EXTINF:11 group-title="Estilo de Vida y Variedades",History HD
+http://154.12.107.98:8000/play/a0c6
+#EXTINF:11 group-title="Estilo de Vida y Variedades",History Channel
+http://154.12.107.98:8000/play/a08q
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Hola TV HD
+http://154.12.107.98:8000/play/a0cc
+#EXTINF:11 group-title="Estilo de Vida y Variedades",HTV
+http://154.12.107.98:8000/play/a0j1
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Lifetime
+http://154.12.107.98:8000/play/a09n
+#EXTINF:11 group-title="Estilo de Vida y Variedades",LVM
+http://154.12.107.98:8000/play/a07n
+#EXTINF:11 group-title="Estilo de Vida y Variedades",Natgeo
+http://154.12.107.98:8000/play/a0a1
+#EXTINF:11 group-title="Estilo de Vida y Variedades",National Geographic
+http://154.12.107.98:8000/play/a09m
+#EXTINF:11 group-title="Estilo de Vida y Variedades",SONY
+http://154.12.107.98:8000/play/a08j
+#EXTINF:11 group-title="Estilo de Vida y Variedades",SONY HD
+http://154.12.107.98:8000/play/a0bv
+#EXTINF:11 group-title="Estilo de Vida y Variedades",SUN
+http://154.12.107.98:8000/play/a0ix
+#EXTINF:11 group-title="Estilo de Vida y Variedades",TLC
+http://154.12.107.98:8000/play/a08r
